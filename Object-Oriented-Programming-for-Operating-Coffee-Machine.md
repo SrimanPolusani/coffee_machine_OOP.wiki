@@ -48,7 +48,8 @@ class CoffeeMachine:
             resources[ingredient] = resources[ingredient] - amount
 
     def insert_coins(self):
-        """This method takes input(coins) from the user and calculates the amount. It refunds the amount if inserted coins are less than actual prize, gives the change and coffee if it is more."""
+        """This method takes input(coins) from the user and calculates the amount. It refunds the \
+amount if inserted coins are less than actual prize, gives the change and coffee if it is more."""
         print(f"{self.choice} costs ${self.choice_cost}. Insert the coins.")
         quarters = int(input("How many quarters?: "))
         dimes = int(input("How many dimes?: "))
