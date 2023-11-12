@@ -48,8 +48,8 @@ class CoffeeMachine:
             resources[ingredient] = resources[ingredient] - amount
 
     def insert_coins(self):
-        """This method takes input(coins) from the user and calculates the amount. It refunds the \
-        amount if inserted coins are less than actual prize, gives the change and coffee if it is more."""
+        """This method takes input(coins) from the user and calculates the amount. It refunds the amount 
+        if inserted coins are less than actual prize, gives the change and coffee if it is more."""
         print(f"{self.choice} costs ${self.choice_cost}. Insert the coins.")
         quarters = int(input("How many quarters?: "))
         dimes = int(input("How many dimes?: "))
@@ -79,7 +79,8 @@ class CoffeeMachine:
             self.starter_terminator()
 
     def starter_terminator(self):
-        """This method restarts the process of CoffeeMachine object if user inputs 'yes' and terminates it with a 'no'"""
+        """This method restarts the process of CoffeeMachine object if user inputs 'yes' and terminates
+        it with a 'no'"""
         on = input("Any other orders? 'yes' or 'no'? ").lower()
         if on == 'yes':
             self.choice = self.take_choice()
@@ -101,7 +102,8 @@ class CoffeeMachine:
         return True
 
     def ingredients_and_cost(self):
-        """The purpose of this method is to cut down the lines of code and avoid repeating lines in redirecting_func method"""
+        """The purpose of this method is to cut down the lines of code and avoid repeating lines in 
+        redirecting_func method"""
         self.choice_ingredients = MENU[self.choice]['ingredients']
         self.choice_cost = MENU[self.choice]['cost']
 
